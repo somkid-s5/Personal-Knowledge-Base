@@ -1,4 +1,14 @@
-# 📚 Personal Knowledge Base — สมุดโน้ตเรียนรู้ของฉัน
+<div align="center">
+
+# Personal Knowledge Base
+
+**สมุดโน้ตเรียนรู้ Cloud, Infrastructure, Security และ Database**
+
+![Learning systems overview](assets/visual-memory/learning-map.svg)
+
+</div>
+
+## Overview
 
 สมุดโน้ตส่วนตัวสำหรับเรียน Cloud, Infrastructure, Security และ Database เน้นอ่านเข้าใจง่าย มีภาพจำ ตัวอย่างงานจริง Lab และเส้นทางการเรียนต่อเนื่อง
 
@@ -12,12 +22,12 @@
 
 ## 🎨 เรียนจาก Icon + Diagram ก่อนอ่านเนื้อหา
 
-![Five learning systems visual overview](./assets/visual-memory/learning-map.svg)
+[เปิดภาพรวม Learning Systems](./assets/visual-memory/learning-map.svg)
 
 **🧠 จำภาพก่อน → 📘 อ่าน Markdown → 🧪 ลง Lab → 🩺 Troubleshoot**  
 เปิด [Icon-First Visual Gallery](./VISUAL-GALLERY.md) เพื่อดูแผนภาพของทุกวิชา โดยคงเนื้อหา Note, Lab และ Source-of-Truth เดิมครบถ้วน
 
-## 📚 เลือกวิชาที่จะเรียน
+## Features and learning tracks — เลือกวิชาที่จะเรียน
 
 | Learning system | Goal | Status |
 |---|---|---|
@@ -68,7 +78,7 @@ Historical migration records remain under [docs/](./docs/) but are not the curre
 
 ---
 
-## Repository structure
+## Project structure
 
 ~~~text
 <repository-root>/
@@ -170,6 +180,8 @@ Diagrams are part of the explanation when relationships or flows matter.
 > Open the repo → choose one active learning goal → follow one coherent path. Google Drive remains the broader source library; GitHub contains the curated knowledge systems.
 
 ## 🔎 หลักฐานความถูกต้องของบทเรียน (Full Content QA)
+
+บทเรียน GCP ACE เรื่อง compute resources มีการอัปเดต draft และบันทึก QA gaps; โปรดตรวจสถานะจากเอกสารของแต่ละ track ก่อนสรุปว่าครบถ้วน
 
 Build ผ่านและมี Objective Mapping ครบ **ไม่เท่ากับ** ตรวจสอบความถูกต้องทุกข้อเท็จจริงหรือ Lab ผ่านการทดลองจริง อ่าน [Full Content QA — Evidence & Open Gaps](./docs/FULL-CONTENT-QA-2026-10-21.md) เพื่อดูสิ่งที่ยืนยันจากผู้ผลิตแล้ว, สิ่งที่ตรวจอัตโนมัติ และสิ่งที่ยังต้องทดสอบใน Sandbox
 
