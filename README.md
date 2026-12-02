@@ -4,7 +4,7 @@
 
 **สมุดโน้ตเรียนรู้ Cloud, Infrastructure, Security และ Database**
 
-![Learning systems overview](assets/visual-memory/learning-map.svg)
+![SMART Learning Hub product cover](assets/readme/cover.svg)
 
 </div>
 
@@ -19,6 +19,10 @@
 > **Quality model:** source-of-truth → teachable content → visual learning → practice/troubleshooting → QA
 
 ---
+
+## Product preview
+
+![Existing learning hub screenshot](https://raw.githubusercontent.com/somkid-s5/portfolio-site/07f798eae932ed1cb2163a86c2191651b59287e2/public/work/personal-knowledge-base.png)
 
 ## 🎨 เรียนจาก Icon + Diagram ก่อนอ่านเนื้อหา
 
