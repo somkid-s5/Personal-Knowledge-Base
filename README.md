@@ -2,17 +2,17 @@
 
 # Personal Knowledge Base
 
-**สมุดโน้ตเรียนรู้ Cloud, Infrastructure, Security และ Database**
+**Structured learning systems for cloud, infrastructure, security and databases**
 
 ![SMART Learning Hub product cover](assets/readme/cover.svg)
+
+[Learning website](https://somkid-s5.github.io/Personal-Knowledge-Base/) · [Thai documentation](README.th.md)
 
 </div>
 
 ## Overview
 
-สมุดโน้ตส่วนตัวสำหรับเรียน Cloud, Infrastructure, Security และ Database เน้นอ่านเข้าใจง่าย มีภาพจำ ตัวอย่างงานจริง Lab และเส้นทางการเรียนต่อเนื่อง
-
-เปิดสมุดโน้ตแล้วเลือก **วิชาที่อยากเรียน** จากนั้นอ่านตามบท ฝึกทำและทบทวนได้เลย โดยไม่ต้องกังวลว่าเนื้อหาเก็บไว้ในไฟล์หรือโฟลเดอร์ไหน
+A curated knowledge base with five learning tracks, visual explanations, guided labs, practical troubleshooting and source-backed review. The learning material is primarily Thai, with official English technical terminology. The V2 learning website organizes chapters, labs and summaries through course-specific manifests.
 
 > **Repository architecture:** learning system → learning layers → modules/labs/practice/QA  
 > **Default explanation language:** Thai, while preserving official English technical terminology  
@@ -24,32 +24,23 @@
 
 ![Existing learning hub screenshot](https://raw.githubusercontent.com/somkid-s5/portfolio-site/07f798eae932ed1cb2163a86c2191651b59287e2/public/work/personal-knowledge-base.png)
 
-## 🎨 เรียนจาก Icon + Diagram ก่อนอ่านเนื้อหา
+## Visual learning
 
-[เปิดภาพรวม Learning Systems](./assets/visual-memory/learning-map.svg)
+[Learning systems overview](./assets/visual-memory/learning-map.svg)
 
-**🧠 จำภาพก่อน → 📘 อ่าน Markdown → 🧪 ลง Lab → 🩺 Troubleshoot**  
-เปิด [Icon-First Visual Gallery](./VISUAL-GALLERY.md) เพื่อดูแผนภาพของทุกวิชา โดยคงเนื้อหา Note, Lab และ Source-of-Truth เดิมครบถ้วน
+Start with visual explanations, read the notes, then practice and troubleshoot. Browse the [Icon-First Visual Gallery](./VISUAL-GALLERY.md) alongside the original notes and source material.
 
-## Features and learning tracks — เลือกวิชาที่จะเรียน
+## Features and learning tracks
 
 | Learning system | Goal | Status |
 |---|---|---|
-| [AWS-SAA-C03](./AWS-SAA-C03/) | AWS architecture + AWS Certified Solutions Architect – Associate | **Verified learning system** |
-| [Azure-AZ-104](./Azure-AZ-104/) | Microsoft Azure Administrator | **Verified Current Objective Scope** |
-| [GCP-ACE](./GCP-ACE/) | Google Cloud Associate Cloud Engineer | **Verified Non-Lab Objective Scope** |
-| [ISC2-CC](./ISC2-CC/) | ISC2 Certified in Cybersecurity — current 2026 outline | **Verified Current Objective Teaching Scope — 19/19** |
-| [Oracle-Database](./Oracle-Database/) | Oracle Database administration — 19c foundation + current 26ai layer | **In Progress — foundation mapped, current layer established** |
+| [AWS-SAA-C03](./AWS-SAA-C03/) | AWS architecture + AWS Certified Solutions Architect – Associate | Documented learning baseline |
+| [Azure-AZ-104](./Azure-AZ-104/) | Microsoft Azure Administrator | Mapped objective baseline |
+| [GCP-ACE](./GCP-ACE/) | Google Cloud Associate Cloud Engineer | Mapped non-lab objectives; chapter drafts in progress |
+| [ISC2-CC](./ISC2-CC/) | ISC2 Certified in Cybersecurity — current 2026 outline | Documented teaching scope: 19/19 |
+| [Oracle-Database](./Oracle-Database/) | Oracle Database administration — 19c foundation + current 26ai layer | In progress: foundation mapped, newer version layer established |
 
-~~~mermaid
-flowchart LR
-    ROOT[Personal Knowledge Base]
-    ROOT --> AWS[AWS-SAA-C03]
-    ROOT --> AZ[Azure-AZ-104]
-    ROOT --> GCP[GCP-ACE]
-    ROOT --> CC[ISC2-CC]
-    ROOT --> ORA[Oracle-Database]
-~~~
+![Existing learning systems visual map](assets/visual-memory/learning-map.svg)
 
 ### AWS is intentionally one system
 
@@ -183,14 +174,14 @@ Diagrams are part of the explanation when relationships or flows matter.
 
 > Open the repo → choose one active learning goal → follow one coherent path. Google Drive remains the broader source library; GitHub contains the curated knowledge systems.
 
-## 🔎 หลักฐานความถูกต้องของบทเรียน (Full Content QA)
+## Verification and current work
 
-บทเรียน GCP ACE เรื่อง compute resources มีการอัปเดต draft และบันทึก QA gaps; โปรดตรวจสถานะจากเอกสารของแต่ละ track ก่อนสรุปว่าครบถ้วน
+The October 30 GCP ACE updates add draft compute-resources content and register open QA gaps. These are drafts, not a claim of complete or cloud-verified training. The [Full Content QA report](docs/FULL-CONTENT-QA-2026-10-21.md) distinguishes vendor-confirmed facts, automated checks and sandbox work still required. Review the individual track manifests and QA records before relying on a scope claim.
 
-Build ผ่านและมี Objective Mapping ครบ **ไม่เท่ากับ** ตรวจสอบความถูกต้องทุกข้อเท็จจริงหรือ Lab ผ่านการทดลองจริง อ่าน [Full Content QA — Evidence & Open Gaps](./docs/FULL-CONTENT-QA-2026-10-21.md) เพื่อดูสิ่งที่ยืนยันจากผู้ผลิตแล้ว, สิ่งที่ตรวจอัตโนมัติ และสิ่งที่ยังต้องทดสอบใน Sandbox
+## Learning website V2
 
-## 🗺️ โครงสร้างการเรียนรู้ V2
+Open the [Smart Learning Hub](https://somkid-s5.github.io/Personal-Knowledge-Base/) and follow the course-specific `course.yaml` learning paths. See [V2 organization](docs/KNOWLEDGE-BASE-V2.md) and the [content duplication audit](docs/CONTENT-AUDIT-V2.md) for maintenance context.
 
-เลือกวิชาใน [Smart Learning Hub](https://somkid-s5.github.io/Personal-Knowledge-Base/) แล้วอ่านตามเส้นทางที่กำหนดไว้ใน `course.yaml` ของแต่ละวิชา พร้อม Lab และเอกสารสรุปที่แยกออกจากบทหลัก
+## Tech stack and verification
 
-ดู [การจัด Knowledge Base V2](./docs/KNOWLEDGE-BASE-V2.md) และ [รายงานตรวจเนื้อหาซ้ำ](./docs/CONTENT-AUDIT-V2.md) สำหรับบำรุงรักษาโน้ต
+Markdown, SVG learning visuals, course manifests, a GitHub Pages learning website and GitHub Actions quality workflows. See [current CI](https://github.com/somkid-s5/Personal-Knowledge-Base/actions) for run results; successful builds do not prove factual accuracy or lab execution.
