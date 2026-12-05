@@ -182,6 +182,18 @@ The October 30 GCP ACE updates add draft compute-resources content and register 
 
 Open the [Smart Learning Hub](https://somkid-s5.github.io/Personal-Knowledge-Base/) and follow the course-specific `course.yaml` learning paths. See [V2 organization](docs/KNOWLEDGE-BASE-V2.md) and the [content duplication audit](docs/CONTENT-AUDIT-V2.md) for maintenance context.
 
+
+<!-- readme-gallery:start -->
+## Live website screenshots
+
+Captured from the public website by the repository screenshot workflow.
+
+### Learning dashboard
+
+![Learning dashboard](assets/readme/screenshots/home.png)
+
+<!-- readme-gallery:end -->
+
 ## Tech stack and verification
 
 Markdown, SVG learning visuals, course manifests, a GitHub Pages learning website and GitHub Actions quality workflows. See [current CI](https://github.com/somkid-s5/Personal-Knowledge-Base/actions) for run results; successful builds do not prove factual accuracy or lab execution.
