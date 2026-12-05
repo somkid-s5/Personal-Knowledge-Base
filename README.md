@@ -22,7 +22,7 @@ A curated knowledge base with five learning tracks, visual explanations, guided 
 
 ## Product preview
 
-![Existing learning hub screenshot](https://raw.githubusercontent.com/somkid-s5/portfolio-site/07f798eae932ed1cb2163a86c2191651b59287e2/public/work/personal-knowledge-base.png)
+The current learning hub is shown in the live website screenshots below. The learning interface remains Thai by design.
 
 ## Visual learning
 
